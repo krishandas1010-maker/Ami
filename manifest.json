@@ -2,7 +2,7 @@
   "name": "AMI AI Companion",
   "short_name": "AMI",
   "description": "Mobile AI companion with voice, vision, memory vault, and creative tools.",
-  "start_url": "./Index.html",
+  "start_url": "./",
   "scope": "./",
   "display": "standalone",
   "background_color": "#0f172a",
