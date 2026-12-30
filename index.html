@@ -15,16 +15,6 @@
     }
   </script>
 
-  <!-- Debug console only when debugging locally -->
-  <script>
-    if (window.location.protocol === 'file:' || window.location.hostname === 'localhost' || window.location.search.includes('debug=true')) {
-      var script = document.createElement('script');
-      script.src = "https://cdn.jsdelivr.net/npm/eruda";
-      script.onload = function () { eruda.init(); }
-      document.head.appendChild(script);
-    }
-  </script>
-
   <!-- Pre-load voices -->
   <script>
     if ('speechSynthesis' in window) {
